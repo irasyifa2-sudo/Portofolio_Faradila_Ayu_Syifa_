@@ -1,0 +1,2 @@
+# Portofolio_Faradila_Ayu_Syifa_
+Personal portofolio
